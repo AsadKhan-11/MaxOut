@@ -7,3 +7,10 @@
 .font-spectral {
   font-family: "Merienda", serif;
 }
+.font-roboto {
+  font-family: "Roboto Condensed", serif;
+}
+
+.btn {
+  @apply bg-red-600 text-white  text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300;
+}

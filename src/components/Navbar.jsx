@@ -28,9 +28,7 @@ const Navbar = () => {
             </li>
           </ul>
 
-          <button className="bg-red-600 text-white px-4 py-4 text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300">
-            Get a Quote
-          </button>
+          <button className="btn px-4 py-3">Get a Quote</button>
         </div>
 
         {/* Mobile view */}
