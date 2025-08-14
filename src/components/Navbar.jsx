@@ -1,8 +1,12 @@
-import React from "react";
+import React, { useState } from "react";
+import { CgClose } from "react-icons/cg";
+import { GiHamburgerMenu } from "react-icons/gi";
 
 const Navbar = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
-    <div className="absolute top-0 left-0 w-full z-50">
+    <div className="fixed top-0 left-0 w-full z-50">
       <nav className="flex items-center justify-between py-4 px-4 md:px-10  text-white">
         <h1 className="text-red-600 font-bold text-3xl font-spectral">
           MaxOut
@@ -28,6 +32,46 @@ const Navbar = () => {
             Get a Quote
           </button>
         </div>
+
+        {/* Mobile view */}
+        <div className="lg:hidden flex items-center">
+          <button
+            className="text-white focus:outline-none"
+            onClick={() => setIsOpen(true)}
+          >
+            <GiHamburgerMenu className="text-2xl" />
+          </button>
+        </div>
+
+        {/* Mobile Menu */}
+        {isOpen && (
+          <div className="z-50 absolute top-0 left-0 w-full h-screen flex space-y-6 flex-col items-center justify-center  bg-black/90 text-white p-8 pb-14 transition-all duration-200">
+            <button
+              onClick={() => setIsOpen(false)}
+              className="absolute top-6 right-6 text-3xl cursor-pointer hover:text-red-600 transition-colors duration-300"
+            >
+              <CgClose />
+            </button>
+
+            <ul className="flex flex-col items-center space-y-6 text-xl mt-16">
+              <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
+                <a href="#"> Home </a>
+              </li>
+              <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
+                <a href="#"> About Us </a>
+              </li>
+              <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
+                <a href="#"> Pricing </a>
+              </li>
+              <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
+                <a href="#"> Testimonials</a>
+              </li>
+            </ul>
+            <button className="bg-red-600 text-white px-4 py-2 mt-4 text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300">
+              Get a Quote
+            </button>
+          </div>
+        )}
       </nav>
     </div>
   );
