@@ -14,7 +14,7 @@ const Hero = () => {
             Forge Your <span className="text-red-600 ">Strength</span>. Unleash
             Your <span className="text-red-600 ">Power</span>.
           </h1>
-          <p className="text-[#b0b0b0] text-xl max-w-2xl">
+          <p className="text-[#b0b0b0] text-xl max-w-xl">
             Push past limits. Build the body you've always wanted. At MaxOut,
             every rep brings you closer to greatness.
           </p>

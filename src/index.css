@@ -3,3 +3,7 @@
 .container {
   @apply mx-auto px-4;
 }
+
+.font-spectral {
+  font-family: "Merienda", serif;
+}
