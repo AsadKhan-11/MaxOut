@@ -6,7 +6,7 @@ const AboutUs = () => {
     <div className="bg-[#121212] text-white">
       <div className="grid grid-cols-1 md:grid-cols-2 py-5">
         {/* Text container */}
-        <div className="order-2 md:order-1 flex flex-col justify-center px-6 py-12 md:px-10 space-y-6 text-center md:text-left">
+        <div className="order-2 md:order-1 px-6 py-12 md:px-10 space-y-6 text-center md:text-left">
           <h2 className="text-red-600 text-xl font-semibold">About Us</h2>
           <h3 className="uppercase text-4xl md:text-5xl font-bold font-roboto">
             Begin your fitness story with{" "}
@@ -18,9 +18,7 @@ const AboutUs = () => {
             and a motivating atmosphere to help you push past limits and achieve
             the impossible.
           </p>
-          <button className="btn px-8 py-4 w-auto block">
-            Meet Our Trainers
-          </button>
+          <button className="btn px-8 py-4 ">Meet Our Trainers</button>
         </div>
 
         {/* Image container */}
