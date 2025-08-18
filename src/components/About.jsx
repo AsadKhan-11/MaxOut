@@ -12,7 +12,7 @@ const AboutUs = () => {
             Begin your fitness story with{" "}
             <span className="text-red-600">MaxOut</span>
           </h3>
-          <p className="text-gray-300">
+          <p className="text-[#b0b0b0] text-xl">
             Founded in 2015, MaxOut Gym was built on one belief, fitness should
             be for everyone. We combine world-class equipment, expert coaching,
             and a motivating atmosphere to help you push past limits and achieve
