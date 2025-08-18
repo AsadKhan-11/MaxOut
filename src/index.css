@@ -14,3 +14,17 @@
 .btn {
   @apply inline-block bg-red-600 text-white  text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300;
 }
+
+.img-container {
+  @apply rounded-full overflow-hidden w-[80px] h-[80px] border-2 border-gray-500;
+}
+
+.img-responsive {
+  @apply w-full  object-fill rounded-full shadow-lg;
+}
+.testimonial-container {
+  @apply flex items-center space-x-4;
+}
+.testimonial-name {
+  @apply font-semibold text-xl text-start;
+}
