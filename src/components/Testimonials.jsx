@@ -48,7 +48,7 @@ const Testimonials = () => {
   };
 
   return (
-    <div className="bg-[#121212] text-white py-16 px-6">
+    <div className="bg-[#121212] text-white py-16 px-6 " id="testimonials">
       <div className="max-w-6xl mx-auto text-center space-y-10">
         <h2 className="text-red-600 text-xl font-semibold mb-4">
           Testimonials

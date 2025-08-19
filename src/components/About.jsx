@@ -3,7 +3,7 @@ import bg from "../assets/background5.jpg";
 
 const AboutUs = () => {
   return (
-    <div className="bg-[#121212] text-white">
+    <div className="bg-[#121212] text-white" id="about">
       <div className="grid grid-cols-1 md:grid-cols-2 py-5">
         {/* Text container */}
         <div className="order-2 md:order-1 px-6 py-12 md:px-10 space-y-6 text-center md:text-left">

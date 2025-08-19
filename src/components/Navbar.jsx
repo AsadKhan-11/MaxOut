@@ -7,7 +7,7 @@ const Navbar = () => {
 
   return (
     <div className="fixed top-0 left-0 w-full z-50">
-      <nav className="flex items-center justify-between py-4 px-4 md:px-10  text-white">
+      <nav className="flex items-center justify-between py-4 px-4 md:px-10 text-white">
         <h1 className="text-red-600 font-bold text-3xl font-spectral">
           MaxOut
         </h1>
@@ -15,16 +15,16 @@ const Navbar = () => {
         <div className="hidden lg:flex items-center space-x-15">
           <ul className=" flex space-x-12 text-xl">
             <li className=" hover:text-red-600 transition-all duration-300 cursor-pointer">
-              <a href="#"> Home </a>
+              <a href="#home"> Home </a>
             </li>
             <li className=" hover:text-red-600 transition-all duration-300 cursor-pointer">
-              <a href="#"> About Us </a>
+              <a href="#about"> About Us </a>
             </li>
             <li className=" hover:text-red-600 transition-all duration-300 cursor-pointer">
-              <a href="#"> Pricing </a>
+              <a href="#pricing"> Pricing </a>
             </li>
             <li className=" hover:text-red-600 transition-all duration-300 cursor-pointer">
-              <a href="#"> Testimonials</a>
+              <a href="#testimonials"> Testimonials</a>
             </li>
           </ul>
 
@@ -53,19 +53,19 @@ const Navbar = () => {
 
             <ul className="flex flex-col items-center space-y-6 text-xl mt-16">
               <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
-                <a href="#"> Home </a>
+                <a href="#home"> Home </a>
               </li>
               <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
-                <a href="#"> About Us </a>
+                <a href="#about"> About Us </a>
               </li>
               <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
-                <a href="#"> Pricing </a>
+                <a href="#pricing"> Pricing </a>
               </li>
               <li className="hover:text-red-600 transition-all duration-300 cursor-pointer  text-center">
-                <a href="#"> Testimonials</a>
+                <a href="#testimonials"> Testimonials</a>
               </li>
             </ul>
-            <button className="bg-red-600 text-white px-4 py-2 mt-4 text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300">
+            <button className="bg-red-600 text-white px-4 py-4 mt-4 text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300">
               Get a Quote
             </button>
           </div>

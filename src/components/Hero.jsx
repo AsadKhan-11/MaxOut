@@ -4,7 +4,8 @@ const Hero = () => {
   return (
     <div
       style={{ backgroundImage: `url(${bg})` }}
-      className="relative bg-no-repeat bg-cover bg-top h-screen w-full text-white"
+      className="relative bg-no-repeat bg-cover bg-top h-screen w-full text-white "
+      id="home"
     >
       <div className=" absolute inset-0 bg-black/80 "></div>
 

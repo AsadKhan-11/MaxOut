@@ -2,7 +2,7 @@ import React from "react";
 
 const Pricing = () => {
   return (
-    <div className="bg-black text-white py-16 px-6">
+    <div className="bg-black text-white py-16 px-6" id="pricing">
       <div className="max-w-6xl mx-auto text-center ">
         <h2 className="text-red-600 text-xl font-semibold mb-4">
           Pricing Plans
