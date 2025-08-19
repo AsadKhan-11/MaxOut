@@ -27,10 +27,10 @@ const Navbar = () => {
               <a href="#testimonials"> Testimonials</a>
             </li>
           </ul>
-
-          <button className="btn px-4 py-3">Get a Quote</button>
+          <a href="#contact">
+            <button className="btn px-4 py-3">Get a Quote</button>
+          </a>
         </div>
-
         {/* Mobile view */}
         <div className="lg:hidden flex items-center">
           <button
@@ -65,9 +65,12 @@ const Navbar = () => {
                 <a href="#testimonials"> Testimonials</a>
               </li>
             </ul>
-            <button className="bg-red-600 text-white px-4 py-4 mt-4 text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300">
-              Get a Quote
-            </button>
+            <a href="#contact">
+              {" "}
+              <button className="bg-red-600 text-white px-4 py-4 mt-4 text-lg font-semibold rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 hover:cursor-pointer transform transition duration-300">
+                Get a Quote
+              </button>
+            </a>
           </div>
         )}
       </nav>
