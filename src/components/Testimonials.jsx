@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import Sara from "../assets/sara.jpg";
-import James from "../assets/james.jpg";
-import Emily from "../assets/emily.jpg";
-import Daniel from "../assets/daniel.jpg";
+import Sara from "../assets/Sara.jpg";
+import James from "../assets/James.jpg";
+import Emily from "../assets/Emily.jpg";
+import Daniel from "../assets/Daniel.jpg";
 const testimonials = [
   {
     id: 1,
