@@ -15,7 +15,7 @@ const Pricing = () => {
           Choose a plan that fits your fitness journey.
         </p>
 
-        <div className="grid gap-8 md:grid-cols-3">
+        <div className="grid w-[70%] mx-auto md:w-full gap-8 md:grid-cols-3">
           {/* Basic Plan */}
           <div className="bg-white rounded-2xl shadow-lg p-8 hover:-translate-y-2 transform transition duration-300">
             <h3 className="text-2xl font-semibold text-gray-800 mb-4">Basic</h3>
@@ -66,7 +66,6 @@ const Pricing = () => {
               <li>✅ Unlimited Group Classes</li>
               <li>✅ 5 Personal Training Sessions / month</li>
               <li>✅ Nutrition & Diet Consultation</li>
-              <li>✅ Priority customer support</li>
             </ul>
             <button className="cursor-pointer w-full bg-red-600 text-white py-3 rounded-lg font-semibold hover:bg-red-700 transition">
               Get Started
