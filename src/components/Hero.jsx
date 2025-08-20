@@ -11,11 +11,11 @@ const Hero = () => {
 
       <div className="relative grid grid-cols-1 md:grid-cols-2  gap-4 h-full place-items-center ">
         <div className=" px-5 z-10 flex flex-col items-center justify-center h-full space-y-8 text-center">
-          <h1 className="text-5xl font-bold leading-tight ">
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight ">
             Forge Your <span className="text-red-600 ">Strength</span>. Unleash
             Your <span className="text-red-600 ">Power</span>.
           </h1>
-          <p className="text-[#b0b0b0] text-xl max-w-xl">
+          <p className="text-[#b0b0b0] text-lg max-w-xl">
             Push past limits. Build the body you've always wanted. At MaxOut,
             every rep brings you closer to greatness.
           </p>
